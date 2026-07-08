@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+server/node_modules/
+
+# OS / editor
+.DS_Store
+*.log
+
+# Local server logs / scratch
+/tmp/
+
+# Original source artifacts (workbook, dossiers, screenshots) — not needed to run the app
+project/uploads/
+
+# Legacy sheet-derived data now served live from Snowflake (see server/).
+# The app no longer reads these; the three static JSONs it DOES need are kept.
+project/src/data/recommendations.json
+project/src/data/detail.json
+project/src/data/acs_strat.json
+project/src/data/client_refs.json
+project/src/data/publisher_summary.json
+project/src/data/supply_notes.json
